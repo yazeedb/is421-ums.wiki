@@ -23,4 +23,5 @@ Form inputs must be made safe through sanitization. AngularJS provides a `$sanit
 ### Spam Prevention
 To prevent spambots, we will place a hidden input field on the form. The hidden input should stay empty, because the user cannot see it and fill it out. If, however, it does get filled out, we'll know that a spambot is trying to sign up.
 
-### SQL Injection
+### Cross-site request forgery
+To authenticate users, we'll be using JSON Web Tokens (JWTs). JWTs provide stateless authentication, so the user does not have a session that can be hijacked.
