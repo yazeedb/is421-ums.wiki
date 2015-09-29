@@ -1,0 +1,1 @@
+![Users Table](https://web.njit.edu/~auk2/db_design.png)
