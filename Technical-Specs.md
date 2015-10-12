@@ -9,8 +9,8 @@ The User Management System must have the following features
 7.  Promoting users to admin
 
 ## Core Technologies
-* AngularJS - JavaScript MVC Framework
-* NodeJS - Server-side JavaScript platform
+* [AngularJS - JavaScript MVC Framework](https://angularjs.org/)
+* NodeJS - Server-side JavaScript platform(https://nodejs.org/en/)
 * ExpressJS - NodeJS framework
 * MySQL - Database
 * Bootstrap - CSS Framework
