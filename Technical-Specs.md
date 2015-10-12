@@ -10,10 +10,10 @@ The User Management System must have the following features
 
 ## Core Technologies
 * [AngularJS - JavaScript MVC Framework](https://angularjs.org/)
-* NodeJS - Server-side JavaScript platform(https://nodejs.org/en/)
-* ExpressJS - NodeJS framework
-* MySQL - Database
-* Bootstrap - CSS Framework
+* [NodeJS - Server-side JavaScript platform](https://nodejs.org/en/)
+* [ExpressJS - NodeJS framework](http://expressjs.com/)
+* [MySQL - Database](https://www.mysql.com/)
+* [Bootstrap - CSS Framework](http://getbootstrap.com/)
 * [NodeJS MySQL Driver](https://www.npmjs.com/package/mysql)
 
 ## Security Concerns
